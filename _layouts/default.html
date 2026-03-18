@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title | default: "VistaUpdater" }}</title>
+    <link rel="icon" href="/assets/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/assets/index.css" />
+  </head>
+
+  <body>
+    {% include sidebar.html %}
+    <div class="page-shell">
+      <div class="page-topbar">
+        <div class="page-topbar-inner">
+          <div class="page-brand">
+            <h1 class="page-site-title">VistaUpdater</h1>
+            <p class="page-tagline">Windows Vista / 7 の更新環境を、レガシー PC でももう一度使えるようにします。</p>
+          </div>
+        </div>
+      </div>
+      <div class="page-body">
+        {{ content }}
+      </div>
+
+      {% if page.footer != false %}
+        {% include footer.html %}
+      {% endif %}
+    </div>
+  </body>
+
+  <script src="/assets/index.js"></script>
+</html>

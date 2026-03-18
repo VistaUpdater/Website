@@ -1,133 +1,125 @@
 ---
+layout: default
+title: VistaUpdater - Windows VistaのWindows Updateを復活
 ---
-<!DOCTYPE html>
-<html>
-
-<head>
-  <meta charset="UTF-8" />
-  <title>VistaUpdater - Windows VistaのWindows Updateを復活。</title>
-  <link rel="icon" href="/assets/favicon.ico" />
-  <link rel="stylesheet" type="text/css" href="/assets/index.css" />
-</head>
-
-<body>
-  {% include sidebar.html %}
-
-  <div class="content">
-    <section>
-      <h1>VistaUpdaterへようこそ。</h1>
-      <h2>このソフトウェアについて</h2>
-      <p class="left">
-        Windows Vista の自動更新 (Windows Update)
-        を利用できるようにします。<br />
-        このソフトウェアは、Vista_SHA2_WUC (1.3.5からWSUS Proxy NT6)を自動化したものです。<br /><br />
-
-        Microsoft
-        は、2020年の8月頃にSHA-1ベースのエンドポイントを廃止しました。<br />
-        そのことにより、Windows Vista
-        のアップデートサーバーには接続できなくなりました。<br /><br />
-
-        Windows Update
-        では、ドライバーや更新プログラムを受け取ることができますが、その方法が利用できなくなってしまったのです。<br />
-        そこでリリースされたのが、VistaUpdaterです。このツールは、自動でWindows
-        Updateと自動更新を復活させます。<br /><br />
-
-        近いうちには、Windows Server 2008 の更新(ESU含む)も、Windows
-        Updateから取得できるようにします。<br />
-
-        <strong>2023/10/19: VistaUpdater
-          v1.1がリリースされました。このバージョンにはバグ修正が含まれています。</strong><br />
-        <strong>2023/10/22: VistaUpdater
-          v1.2がリリースされました。このバージョンには機能強化が含まれています。</strong><br />
-        <strong>2023/10/22: VistaUpdater v1.2にパッチを当てました。Service Pack
-          Installerを実行したあとにエラーが発生する問題を修正しました。</strong><br />
-        <strong>2023/10/22: VistaUpdater
-          v1.2にパッチを当てました。アップデートが無限ループする問題を修正しました。</strong><br />
-        <strong>2023/10/23: VistaUpdater
-          v1.2.1がリリースされました。このバージョンには機能強化が含まれています。</strong><br />
-        <strong>2023/10/25: 新しいウェブサイトのUIをテスト中です。<br />
-        </strong>
-        <strong>2023/10/28: VistaUpdater
-          v1.3がリリースされました。このバージョンには機能強化とバグ修正が含まれています。</strong><br />
-        <strong>2023/10/29: VistaUpdater
-          v1.3.1がリリースされました。このバージョンには機能強化が含まれています。</strong><br />
-        <strong>2023/11/10: VistaUpdater
-          v1.3.2がリリースされました。このバージョンには機能強化とバグ修正が含まれています。</strong><br />
-        <strong>2023/11/23: VistaUpdater
-          v1.3.3がリリースされました。このバージョンにはバグ修正が含まれています。</strong><br />
-        <strong>2023/11/25: Win7Updater
-          v1.1.4がリリースされました。このバージョンにはバグ修正が含まれています。</strong><br />
-        <strong>2023/12/24: VistaUpdater
-          v1.3.4がリリースされました。このバージョンにはバグ修正が含まれています。</strong><br>
-        <strong>2024/04/01: お久しぶりですね。Win7Updater
-          v1.1.5がリリースされました。このバージョンにはバグ修正が含まれています。</strong><br>
-        <strong>2024/08/31: お久しぶりですね。VistaUpdater
-          v1.3.5がリリースされました。このバージョンにはバグ修正が含まれています。</strong>
-      </p>
-    </section>
-
-    <section>
-      <h2>注意</h2>
-      <p class="left">
-        このプログラムは、古いOSを使い続けることを推奨してるわけではなく、エンターテイメントや古いソフトウェアを実行する方向けに作られました。<br />
-        Linux、Windows
-        10、11などの正式にサポートされているOSを使用してください。それでも使用する場合は、以下からダウンロードすることができます。
-      </p>
-    </section>
-
-    <div class="left box" style="background-color: rgb(201, 242, 255); width: 30%">
-      <h1>&emsp;VistaUpdater</h1>
-      <p>
-        &emsp;&emsp;互換性がある製品: Windows Vista<br />
-        &emsp;&emsp;すべてのエディション<br />
-        &emsp;&emsp;x64、x86 プロセッサー、RTM、Service Pack 1 / 2
-      </p>
-      &emsp;&emsp;現在のバージョン: 1.4<br /><br />&emsp;&emsp;<a id="button"
-        href="/tools/VistaUpdater.exe">最新版をダウンロード</a><br /><br />
+<div class="content">
+  <div class="window hero">
+    <div class="window-inner">
+      <div class="window-content">
+        <h1 class="hero-title">VistaUpdater へようこそ。</h1>
+        <p class="hero-lead">
+          Windows Vista と Windows 7 の更新環境を、当時の操作感を保ったまま整え直すための配布サイトです。VistaUpdater は Vista の Windows Update と自動更新の復旧をまとめて補助し、関連ツールもこのサイトから取得できます。
+        </p>
+        <div class="notice-strip">
+          古い OS の継続利用を推奨するものではありません。レトロ PC の保存、検証環境、互換性確認を前提に利用してください。
+        </div>
+      </div>
     </div>
-    <br />
-
-    <div class="left box" style="background-color: rgb(201, 242, 255); width: 30%">
-      <h1>&emsp;Win7Updater</h1>
-      <p>
-        &emsp;&emsp;互換性がある製品: Windows 7<br />
-        &emsp;&emsp;すべてのエディション<br />
-        &emsp;&emsp;x64、x86 プロセッサー、RTM / Service Pack 1
-      </p>
-      &emsp;&emsp;現在のバージョン: 1.1.6<br /><br />&emsp;&emsp;<a id="button"
-        href="/tools/Win7Updater.exe">最新版をダウンロード</a><br /><br />
-    </div>
-    <br />
-
-    <section>
-      <h2>クレジット</h2>
-      <p class="left">
-        <strong>VistaUpdater は、Vista_SHA2_WUC、WSUS Proxy
-          の製作者、応援してくれている皆さんに感謝します。</strong><br />
-        VistaUpdaterのサイトは広告なしであり(レガシーブラウザではそもそも表示できない)、アフィリエイトをしていません。<br />
-        Patreonでランクを購入することが、VistaUpdaterの開発の手助けとなります。
-        <strong><a href="https://www.patreon.com/raisandesu/membership">Patreonでランクを購入</a></strong>
-      </p>
-
-      <ul style="list-style-type: initial" class="left">
-        <li>
-          雷 -
-          VistaUpdaterのオーナー(プログラミング、アイコン作成、サポート等)
-        </li>
-        <li>もち米 - VistaUpdaterとWin7Updaterのバナーを作成してくれた人</li>
-        <li>いるしあ - 雷のPatreonに参加してくれた人(サポーター)</li>
-      </ul>
-    </section>
   </div>
-  <footer>
-    <p>
-      &copy; 2023 - 2024 Rai. All rights reversed.<br /><br />
-      このソフトウェアによってコンピューターに何らかの問題を起こした場合、雷さんや開発者は責任を取りません。<br />
-      実行する前に、必ずデータのバックアップを行うようにしてください。
-    </p>
-  </footer>
-</body>
 
-<script src="assets/index.js"></script>
+  <div class="download-grid">
+    <div class="download-card">
+      <div class="card-inner">
+        <div class="card-body">
+          <h2 class="card-title">VistaUpdater</h2>
+          <p class="card-meta"><span class="badge">Windows Vista</span> すべてのエディション / x64 / x86 / RTM / SP1 / SP2</p>
+          <p>
+            Vista_SHA2_WUC と WSUS Proxy NT6 の導入手順を自動化し、Windows Update と自動更新を再び使える状態へ戻します。
+          </p>
+          <p><strong>現在のバージョン: 1.4</strong></p>
+          <div class="button-row">
+            <a class="button" href="/tools/VistaUpdater.exe">最新版をダウンロード</a>
+          </div>
+        </div>
+      </div>
+    </div>
 
-</html>
+    <div class="download-card card-last">
+      <div class="card-inner">
+        <div class="card-body">
+          <h2 class="card-title">Win7Updater</h2>
+          <p class="card-meta"><span class="badge">Windows 7</span> すべてのエディション / x64 / x86 / RTM / SP1</p>
+          <p>
+            Windows 7 向けの更新補助ツールです。セットアップに必要な調整をまとめて行い、導入作業を簡潔にします。
+          </p>
+          <p><strong>現在のバージョン: 1.1.6</strong></p>
+          <div class="button-row">
+            <a class="button" href="/tools/Win7Updater.exe">最新版をダウンロード</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="card-inner">
+        <div class="card-body">
+          <h2>このソフトウェアについて</h2>
+          <p>
+            Microsoft は 2020 年 8 月ごろに SHA-1 ベースのエンドポイントを廃止しました。その影響で Windows Vista から更新サーバーへ接続できなくなり、標準の Windows Update も利用困難になりました。
+          </p>
+          <p>
+            VistaUpdater はその問題を補い、必要な構成変更をまとめて適用できるようにしたツールです。ドライバーや更新プログラムの取得を再開しやすくします。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="card-inner">
+        <div class="card-body">
+          <h2>利用上の注意</h2>
+          <p>
+            日常利用には、現在もサポートされている OS を使用してください。この配布物は、古いソフトウェアの検証やレトロ PC の維持を目的とする方向けです。
+          </p>
+          <p>
+            実行前に、必ずシステムと重要データのバックアップを取ってください。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-card card-last">
+      <div class="card-inner">
+        <div class="card-body">
+          <h2>クレジット</h2>
+          <p>
+            VistaUpdater は Vista_SHA2_WUC と WSUS Proxy の開発者の皆さん、そして支援してくださる皆さんに支えられています。
+          </p>
+          <ul class="plain-list">
+            <li>雷 - オーナー、プログラミング、アイコン制作、サポート</li>
+            <li>もち米 - VistaUpdater と Win7Updater のバナー制作</li>
+            <li>いるしあ - Patreon サポーター</li>
+          </ul>
+          <div class="button-row">
+            <a class="button button-small" href="https://www.patreon.com/raisandesu/membership">Patreon で支援する</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="window">
+    <div class="window-inner">
+      <div class="window-content">
+        <h2>更新履歴</h2>
+        <div class="updates">
+          <ul class="plain-list">
+            <li><strong>2023/10/19</strong> VistaUpdater v1.1 をリリースしました。</li>
+            <li><strong>2023/10/22</strong> VistaUpdater v1.2 をリリースし、Service Pack Installer 実行後のエラーとアップデートループの問題にパッチを適用しました。</li>
+            <li><strong>2023/10/23</strong> VistaUpdater v1.2.1 をリリースしました。</li>
+            <li><strong>2023/10/28</strong> VistaUpdater v1.3 をリリースしました。</li>
+            <li><strong>2023/10/29</strong> VistaUpdater v1.3.1 をリリースしました。</li>
+            <li><strong>2023/11/10</strong> VistaUpdater v1.3.2 をリリースしました。</li>
+            <li><strong>2023/11/23</strong> VistaUpdater v1.3.3 をリリースしました。</li>
+            <li><strong>2023/11/25</strong> Win7Updater v1.1.4 をリリースしました。</li>
+            <li><strong>2023/12/24</strong> VistaUpdater v1.3.4 をリリースしました。</li>
+            <li><strong>2024/04/01</strong> Win7Updater v1.1.5 をリリースしました。</li>
+            <li><strong>2024/08/31</strong> VistaUpdater v1.3.5 をリリースしました。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

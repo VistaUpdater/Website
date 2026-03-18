@@ -1,80 +1,112 @@
-/* Edited by Rai */
+/* Edited by rai */
 section h1 {
-    font-size: 5vh
+  font-size: 5vh;
 }
-
-
 
 /* Sidebar */
 .sidebar-section {
-    text-align: left;
+  text-align: left;
 
-    color: white;
+  color: white;
 
-    margin-bottom: 5px;
-    margin-left: 10px;
+  margin-bottom: 5px;
+  margin-left: 10px;
 }
 
-
-a  {
-    text-decoration: none;
+a {
+  text-decoration: none;
 }
 
 ul {
-    list-style: none;
-    text-align: left;
+  list-style: none;
+  text-align: left;
 }
 
 /* Sidebar Imaging */
 .sidebar-section > a {
-    margin-left: 2vw;
-    
-    color: white;
+  margin-left: 2vw;
+
+  color: white;
+}
+
+.sidebar a {
+  color: #f7fbff;
+}
+
+.sidebar a:hover {
+  color: #fff7b8;
+  text-decoration: underline;
 }
 
 .sidebar-img {
-    display: block;
-    position: absolute;
+  display: block;
+  position: absolute;
 
-    left: 0;
+  left: 0;
 
-    width: 18px;
-    height: 18px;
+  width: 18px;
+  height: 18px;
 }
-
 
 /* Sidebar Title */
 .sidebar-section-title {
-    color: white;
-    opacity: 0.5;
+  color: white;
+  opacity: 0.5;
 }
 
 /* THX legacy update❤ */
 .sidebar {
-    position: fixed;
-    left: 0;
-    width: 208px;
-    height: 100%;
-    overflow: auto;
-    overflow-x: hidden;
-    border: 1px solid #fff;
-    background: #7ba2e7;
-    background-image: linear-gradient(to bottom,#7ba2e7,#6375d6);
-    -pie-background: linear-gradient(to bottom,#7ba2e7,#6375d6);
-    cursor: default;
-    -pie-track-active: false
+  position: fixed;
+  left: 0;
+  width: 208px;
+  height: 100%;
+  overflow: auto;
+  overflow-x: hidden;
+  border: 1px solid #fff;
+  background: #7ba2e7;
+  background-image: linear-gradient(to bottom, #7ba2e7, #6375d6);
+  -pie-background: linear-gradient(to bottom, #7ba2e7, #6375d6);
+  cursor: default;
+  -pie-track-active: false;
 }
 
 .sidebar {
   background: #416fa6;
   background-image: linear-gradient(to bottom, #416fa6, #6bb86e);
-  background-image: url(/assets/sidebar-vista-wallpaper.png),
+  background-image:
+    url(/assets/sidebar-vista-wallpaper.png),
     linear-gradient(to bottom, #416fa6, #6bb86e);
   background-position: bottom left;
   background-size: 100% auto;
   background-repeat: no-repeat;
-  -pie-background: url(/assets/sidebar-vista-wallpaper.png) no-repeat bottom left/100%
-      auto,
+  -pie-background:
+    url(/assets/sidebar-vista-wallpaper.png) no-repeat bottom left/100% auto,
     linear-gradient(to bottom, #416fa6, #6bb86e);
   font-size: 9pt;
+}
+
+@media screen and (max-width: 980px) {
+  .sidebar {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    border-right: 0;
+  }
+
+  .sidebar-section {
+    margin-left: 12px;
+  }
+
+  .sidebar-section > a,
+  .sidebar a {
+    margin-left: 0;
+  }
+
+  .sidebar-img {
+    position: static;
+    display: inline;
+    vertical-align: middle;
+    margin-right: 6px;
+  }
 }
